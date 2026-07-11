@@ -1,0 +1,600 @@
+{
+  "week": 8,
+  "title": "Optimization Mindset",
+  "theme": "Advanced Graphs & Dynamic Programming",
+  "days": [
+    {
+      "id": "day-50",
+      "day": 50,
+      "theme": "Shortest Path Algorithms",
+      "topic": "Advanced Graphs & DP",
+      "pattern": "Shortest Path",
+      "estimatedHours": 3,
+      "objective": "Learn shortest path algorithms through placement-focused practice.",
+      "whyThisMatters": "These topics frequently differentiate strong interview candidates.",
+      "prerequisites": [
+        "Graphs",
+        "Recursion",
+        "Trees"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 0
+      },
+      "learningGoals": [
+        "BFS shortest path",
+        "Dijkstra intuition",
+        "Weighted vs unweighted"
+      ],
+      "concepts": [
+        "BFS shortest path",
+        "Dijkstra intuition",
+        "Weighted vs unweighted"
+      ],
+      "videos": [
+        {
+          "title": "Shortest Path Algorithms",
+          "channel": "Take U Forward (Striver)",
+          "duration": "40-60 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w8d50p1",
+          "title": "Network Delay Time",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Shortest Path",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w8d50p2",
+          "title": "Path With Minimum Effort",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Shortest Path",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w8d50p3",
+          "title": "Cheapest Flights Within K Stops",
+          "platform": "LeetCode",
+          "difficulty": "Hard",
+          "pattern": "Shortest Path",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Wrong DP state",
+        "Ignoring graph edge cases",
+        "Not pruning recursion"
+      ],
+      "placementInsight": "Focus on identifying the underlying pattern before choosing an algorithm.",
+      "reflectionPrompt": "What was the key insight that unlocked today's problems?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-51",
+      "day": 51,
+      "theme": "Union Find (DSU)",
+      "topic": "Advanced Graphs & DP",
+      "pattern": "Disjoint Set Union",
+      "estimatedHours": 3,
+      "objective": "Learn union find (dsu) through placement-focused practice.",
+      "whyThisMatters": "These topics frequently differentiate strong interview candidates.",
+      "prerequisites": [
+        "Graphs",
+        "Recursion",
+        "Trees"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 0
+      },
+      "learningGoals": [
+        "Union",
+        "Find",
+        "Path compression"
+      ],
+      "concepts": [
+        "Union",
+        "Find",
+        "Path compression"
+      ],
+      "videos": [
+        {
+          "title": "Union Find (DSU)",
+          "channel": "Take U Forward (Striver)",
+          "duration": "40-60 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w8d51p1",
+          "title": "Redundant Connection",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Disjoint Set Union",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w8d51p2",
+          "title": "Number of Connected Components",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Disjoint Set Union",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w8d51p3",
+          "title": "Accounts Merge",
+          "platform": "LeetCode",
+          "difficulty": "Hard",
+          "pattern": "Disjoint Set Union",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Wrong DP state",
+        "Ignoring graph edge cases",
+        "Not pruning recursion"
+      ],
+      "placementInsight": "Focus on identifying the underlying pattern before choosing an algorithm.",
+      "reflectionPrompt": "What was the key insight that unlocked today's problems?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-52",
+      "day": 52,
+      "theme": "Minimum Spanning Tree",
+      "topic": "Advanced Graphs & DP",
+      "pattern": "MST",
+      "estimatedHours": 3,
+      "objective": "Learn minimum spanning tree through placement-focused practice.",
+      "whyThisMatters": "These topics frequently differentiate strong interview candidates.",
+      "prerequisites": [
+        "Graphs",
+        "Recursion",
+        "Trees"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 0
+      },
+      "learningGoals": [
+        "Kruskal",
+        "Prim",
+        "Greedy"
+      ],
+      "concepts": [
+        "Kruskal",
+        "Prim",
+        "Greedy"
+      ],
+      "videos": [
+        {
+          "title": "Minimum Spanning Tree",
+          "channel": "Take U Forward (Striver)",
+          "duration": "40-60 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w8d52p1",
+          "title": "Min Cost to Connect All Points",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "MST",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w8d52p2",
+          "title": "Optimize Water Distribution",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "MST",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w8d52p3",
+          "title": "Connecting Cities With Minimum Cost",
+          "platform": "LeetCode",
+          "difficulty": "Hard",
+          "pattern": "MST",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Wrong DP state",
+        "Ignoring graph edge cases",
+        "Not pruning recursion"
+      ],
+      "placementInsight": "Focus on identifying the underlying pattern before choosing an algorithm.",
+      "reflectionPrompt": "What was the key insight that unlocked today's problems?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-53",
+      "day": 53,
+      "theme": "Dynamic Programming Basics",
+      "topic": "Advanced Graphs & DP",
+      "pattern": "1D DP",
+      "estimatedHours": 3,
+      "objective": "Learn dynamic programming basics through placement-focused practice.",
+      "whyThisMatters": "These topics frequently differentiate strong interview candidates.",
+      "prerequisites": [
+        "Graphs",
+        "Recursion",
+        "Trees"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 0
+      },
+      "learningGoals": [
+        "Memoization",
+        "Tabulation",
+        "State definition"
+      ],
+      "concepts": [
+        "Memoization",
+        "Tabulation",
+        "State definition"
+      ],
+      "videos": [
+        {
+          "title": "Dynamic Programming Basics",
+          "channel": "Take U Forward (Striver)",
+          "duration": "40-60 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w8d53p1",
+          "title": "Climbing Stairs",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "1D DP",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w8d53p2",
+          "title": "House Robber",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "1D DP",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w8d53p3",
+          "title": "Min Cost Climbing Stairs",
+          "platform": "LeetCode",
+          "difficulty": "Hard",
+          "pattern": "1D DP",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Wrong DP state",
+        "Ignoring graph edge cases",
+        "Not pruning recursion"
+      ],
+      "placementInsight": "Focus on identifying the underlying pattern before choosing an algorithm.",
+      "reflectionPrompt": "What was the key insight that unlocked today's problems?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-54",
+      "day": 54,
+      "theme": "Dynamic Programming Patterns",
+      "topic": "Advanced Graphs & DP",
+      "pattern": "2D DP",
+      "estimatedHours": 3,
+      "objective": "Learn dynamic programming patterns through placement-focused practice.",
+      "whyThisMatters": "These topics frequently differentiate strong interview candidates.",
+      "prerequisites": [
+        "Graphs",
+        "Recursion",
+        "Trees"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 0
+      },
+      "learningGoals": [
+        "Grid DP",
+        "Transitions",
+        "Optimization"
+      ],
+      "concepts": [
+        "Grid DP",
+        "Transitions",
+        "Optimization"
+      ],
+      "videos": [
+        {
+          "title": "Dynamic Programming Patterns",
+          "channel": "Take U Forward (Striver)",
+          "duration": "40-60 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w8d54p1",
+          "title": "Unique Paths",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "2D DP",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w8d54p2",
+          "title": "Minimum Path Sum",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "2D DP",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w8d54p3",
+          "title": "Longest Common Subsequence",
+          "platform": "LeetCode",
+          "difficulty": "Hard",
+          "pattern": "2D DP",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Wrong DP state",
+        "Ignoring graph edge cases",
+        "Not pruning recursion"
+      ],
+      "placementInsight": "Focus on identifying the underlying pattern before choosing an algorithm.",
+      "reflectionPrompt": "What was the key insight that unlocked today's problems?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-55",
+      "day": 55,
+      "theme": "Backtracking Advanced",
+      "topic": "Advanced Graphs & DP",
+      "pattern": "Backtracking",
+      "estimatedHours": 3,
+      "objective": "Learn backtracking advanced through placement-focused practice.",
+      "whyThisMatters": "These topics frequently differentiate strong interview candidates.",
+      "prerequisites": [
+        "Graphs",
+        "Recursion",
+        "Trees"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 0
+      },
+      "learningGoals": [
+        "Pruning",
+        "Search tree",
+        "Constraint solving"
+      ],
+      "concepts": [
+        "Pruning",
+        "Search tree",
+        "Constraint solving"
+      ],
+      "videos": [
+        {
+          "title": "Backtracking Advanced",
+          "channel": "Take U Forward (Striver)",
+          "duration": "40-60 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w8d55p1",
+          "title": "Word Search",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Backtracking",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w8d55p2",
+          "title": "N-Queens",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Backtracking",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w8d55p3",
+          "title": "Sudoku Solver",
+          "platform": "LeetCode",
+          "difficulty": "Hard",
+          "pattern": "Backtracking",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Wrong DP state",
+        "Ignoring graph edge cases",
+        "Not pruning recursion"
+      ],
+      "placementInsight": "Focus on identifying the underlying pattern before choosing an algorithm.",
+      "reflectionPrompt": "What was the key insight that unlocked today's problems?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-56",
+      "day": 56,
+      "theme": "Weekly Revision & Mock",
+      "topic": "Advanced Graphs & DP",
+      "pattern": "Revision",
+      "estimatedHours": 3,
+      "objective": "Learn weekly revision & mock through placement-focused practice.",
+      "whyThisMatters": "These topics frequently differentiate strong interview candidates.",
+      "prerequisites": [
+        "Graphs",
+        "Recursion",
+        "Trees"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 0
+      },
+      "learningGoals": [
+        "DP recap",
+        "Graph recap",
+        "Mock"
+      ],
+      "concepts": [
+        "DP recap",
+        "Graph recap",
+        "Mock"
+      ],
+      "videos": [
+        {
+          "title": "Weekly Revision & Mock",
+          "channel": "Take U Forward (Striver)",
+          "duration": "40-60 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w8d56p1",
+          "title": "Re-solve House Robber",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Revision",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w8d56p2",
+          "title": "Re-solve Redundant Connection",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Revision",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w8d56p3",
+          "title": "Mock: 2 Medium + 1 Hard",
+          "platform": "LeetCode",
+          "difficulty": "Hard",
+          "pattern": "Revision",
+          "why": "Builds today's core pattern.",
+          "estimatedMinutes": 40,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Wrong DP state",
+        "Ignoring graph edge cases",
+        "Not pruning recursion"
+      ],
+      "placementInsight": "Focus on identifying the underlying pattern before choosing an algorithm.",
+      "reflectionPrompt": "What was the key insight that unlocked today's problems?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    }
+  ],
+  "weeklyTakeaways": [
+    "Recognize DP states",
+    "Use DSU and shortest path",
+    "Apply optimization patterns"
+  ]
+}

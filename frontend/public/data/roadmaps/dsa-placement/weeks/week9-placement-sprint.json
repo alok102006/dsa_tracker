@@ -1,0 +1,588 @@
+{
+  "week": 9,
+  "title": "Placement Sprint",
+  "theme": "Interview Readiness",
+  "days": [
+    {
+      "id": "day-57",
+      "day": 57,
+      "theme": "Arrays, Strings & Binary Search Revision",
+      "topic": "Placement Sprint",
+      "pattern": "Mixed Revision",
+      "estimatedHours": 3,
+      "objective": "Consolidate learning through arrays, strings & binary search revision.",
+      "whyThisMatters": "Revision and interview simulation improve recall, confidence, and speed.",
+      "prerequisites": [
+        "Weeks 1-8"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 1
+      },
+      "learningGoals": [
+        "Revise core patterns",
+        "Recognize optimal approach",
+        "Improve speed"
+      ],
+      "concepts": [
+        "Revise core patterns",
+        "Recognize optimal approach",
+        "Improve speed"
+      ],
+      "videos": [
+        {
+          "title": "Arrays, Strings & Binary Search Revision",
+          "channel": "Take U Forward (Striver)",
+          "duration": "Review",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w9d57p1",
+          "title": "Two Sum",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Mixed Revision",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w9d57p2",
+          "title": "Longest Substring Without Repeating Characters",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Mixed Revision",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w9d57p3",
+          "title": "Search in Rotated Sorted Array",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Mixed Revision",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Rushing without planning",
+        "Ignoring edge cases",
+        "Poor communication"
+      ],
+      "placementInsight": "Explain your thought process clearly\u2014communication is as important as the final solution.",
+      "reflectionPrompt": "What is your biggest strength now, and what should you revise before interviews?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-58",
+      "day": 58,
+      "theme": "Linked Lists, Stack, Queue & Trees",
+      "topic": "Placement Sprint",
+      "pattern": "Mixed Revision",
+      "estimatedHours": 3,
+      "objective": "Consolidate learning through linked lists, stack, queue & trees.",
+      "whyThisMatters": "Revision and interview simulation improve recall, confidence, and speed.",
+      "prerequisites": [
+        "Weeks 1-8"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 1
+      },
+      "learningGoals": [
+        "Pointer problems",
+        "Traversal review",
+        "Data structure selection"
+      ],
+      "concepts": [
+        "Pointer problems",
+        "Traversal review",
+        "Data structure selection"
+      ],
+      "videos": [
+        {
+          "title": "Linked Lists, Stack, Queue & Trees",
+          "channel": "Take U Forward (Striver)",
+          "duration": "Review",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w9d58p1",
+          "title": "Reverse Linked List",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Mixed Revision",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w9d58p2",
+          "title": "Valid Parentheses",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Mixed Revision",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w9d58p3",
+          "title": "Validate Binary Search Tree",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Mixed Revision",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Rushing without planning",
+        "Ignoring edge cases",
+        "Poor communication"
+      ],
+      "placementInsight": "Explain your thought process clearly\u2014communication is as important as the final solution.",
+      "reflectionPrompt": "What is your biggest strength now, and what should you revise before interviews?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-59",
+      "day": 59,
+      "theme": "Graphs & Dynamic Programming",
+      "topic": "Placement Sprint",
+      "pattern": "Mixed Advanced",
+      "estimatedHours": 3,
+      "objective": "Consolidate learning through graphs & dynamic programming.",
+      "whyThisMatters": "Revision and interview simulation improve recall, confidence, and speed.",
+      "prerequisites": [
+        "Weeks 1-8"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 1
+      },
+      "learningGoals": [
+        "Combine graph/DP",
+        "State identification",
+        "Traversal choice"
+      ],
+      "concepts": [
+        "Combine graph/DP",
+        "State identification",
+        "Traversal choice"
+      ],
+      "videos": [
+        {
+          "title": "Graphs & Dynamic Programming",
+          "channel": "Take U Forward (Striver)",
+          "duration": "Review",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w9d59p1",
+          "title": "Number of Islands",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Mixed Advanced",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w9d59p2",
+          "title": "House Robber",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Mixed Advanced",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w9d59p3",
+          "title": "Course Schedule",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Mixed Advanced",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Rushing without planning",
+        "Ignoring edge cases",
+        "Poor communication"
+      ],
+      "placementInsight": "Explain your thought process clearly\u2014communication is as important as the final solution.",
+      "reflectionPrompt": "What is your biggest strength now, and what should you revise before interviews?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-60",
+      "day": 60,
+      "theme": "Company OA Simulation",
+      "topic": "Placement Sprint",
+      "pattern": "Mock Assessment",
+      "estimatedHours": 3,
+      "objective": "Consolidate learning through company oa simulation.",
+      "whyThisMatters": "Revision and interview simulation improve recall, confidence, and speed.",
+      "prerequisites": [
+        "Weeks 1-8"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 1
+      },
+      "learningGoals": [
+        "Timed solving",
+        "Accuracy",
+        "Time management"
+      ],
+      "concepts": [
+        "Timed solving",
+        "Accuracy",
+        "Time management"
+      ],
+      "videos": [
+        {
+          "title": "Company OA Simulation",
+          "channel": "Take U Forward (Striver)",
+          "duration": "Review",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w9d60p1",
+          "title": "OA Mock 1",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Mock Assessment",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w9d60p2",
+          "title": "OA Mock 2",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Mock Assessment",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w9d60p3",
+          "title": "OA Mock 3",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Mock Assessment",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Rushing without planning",
+        "Ignoring edge cases",
+        "Poor communication"
+      ],
+      "placementInsight": "Explain your thought process clearly\u2014communication is as important as the final solution.",
+      "reflectionPrompt": "What is your biggest strength now, and what should you revise before interviews?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-61",
+      "day": 61,
+      "theme": "Behavioral & CS Fundamentals",
+      "topic": "Placement Sprint",
+      "pattern": "Interview Prep",
+      "estimatedHours": 3,
+      "objective": "Consolidate learning through behavioral & cs fundamentals.",
+      "whyThisMatters": "Revision and interview simulation improve recall, confidence, and speed.",
+      "prerequisites": [
+        "Weeks 1-8"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 1
+      },
+      "learningGoals": [
+        "OOP",
+        "DBMS",
+        "OS",
+        "CN"
+      ],
+      "concepts": [
+        "OOP",
+        "DBMS",
+        "OS",
+        "CN"
+      ],
+      "videos": [
+        {
+          "title": "Behavioral & CS Fundamentals",
+          "channel": "Take U Forward (Striver)",
+          "duration": "Review",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w9d61p1",
+          "title": "Prepare HR answers",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Interview Prep",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w9d61p2",
+          "title": "Review resume",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Interview Prep",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w9d61p3",
+          "title": "Revise core CS",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Interview Prep",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Rushing without planning",
+        "Ignoring edge cases",
+        "Poor communication"
+      ],
+      "placementInsight": "Explain your thought process clearly\u2014communication is as important as the final solution.",
+      "reflectionPrompt": "What is your biggest strength now, and what should you revise before interviews?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-62",
+      "day": 62,
+      "theme": "Full Mock Interview",
+      "topic": "Placement Sprint",
+      "pattern": "Mock Interview",
+      "estimatedHours": 3,
+      "objective": "Consolidate learning through full mock interview.",
+      "whyThisMatters": "Revision and interview simulation improve recall, confidence, and speed.",
+      "prerequisites": [
+        "Weeks 1-8"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 1
+      },
+      "learningGoals": [
+        "Communicate",
+        "Think aloud",
+        "Optimize"
+      ],
+      "concepts": [
+        "Communicate",
+        "Think aloud",
+        "Optimize"
+      ],
+      "videos": [
+        {
+          "title": "Full Mock Interview",
+          "channel": "Take U Forward (Striver)",
+          "duration": "Review",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w9d62p1",
+          "title": "Mock Coding Round",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Mock Interview",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w9d62p2",
+          "title": "Mock Technical Round",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Mock Interview",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w9d62p3",
+          "title": "Feedback Review",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Mock Interview",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Rushing without planning",
+        "Ignoring edge cases",
+        "Poor communication"
+      ],
+      "placementInsight": "Explain your thought process clearly\u2014communication is as important as the final solution.",
+      "reflectionPrompt": "What is your biggest strength now, and what should you revise before interviews?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-63",
+      "day": 63,
+      "theme": "Final Placement Sprint",
+      "topic": "Placement Sprint",
+      "pattern": "Capstone",
+      "estimatedHours": 3,
+      "objective": "Consolidate learning through final placement sprint.",
+      "whyThisMatters": "Revision and interview simulation improve recall, confidence, and speed.",
+      "prerequisites": [
+        "Weeks 1-8"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 1
+      },
+      "learningGoals": [
+        "Confidence",
+        "Revision",
+        "Plan"
+      ],
+      "concepts": [
+        "Confidence",
+        "Revision",
+        "Plan"
+      ],
+      "videos": [
+        {
+          "title": "Final Placement Sprint",
+          "channel": "Take U Forward (Striver)",
+          "duration": "Review",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w9d63p1",
+          "title": "Revisit weak problems",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Capstone",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w9d63p2",
+          "title": "Favorite 5 Mediums",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Capstone",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w9d63p3",
+          "title": "Final Reflection",
+          "platform": "LeetCode/Custom",
+          "difficulty": "Mixed",
+          "pattern": "Capstone",
+          "why": "Strengthens interview readiness.",
+          "estimatedMinutes": 45,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Rushing without planning",
+        "Ignoring edge cases",
+        "Poor communication"
+      ],
+      "placementInsight": "Explain your thought process clearly\u2014communication is as important as the final solution.",
+      "reflectionPrompt": "What is your biggest strength now, and what should you revise before interviews?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    }
+  ],
+  "weeklyTakeaways": [
+    "Revise all major DSA patterns",
+    "Practice under interview conditions",
+    "Prepare for technical and HR rounds"
+  ]
+}

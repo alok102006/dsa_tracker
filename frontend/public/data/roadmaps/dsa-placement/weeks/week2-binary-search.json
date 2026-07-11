@@ -1,0 +1,530 @@
+{
+  "week": 2,
+  "title": "Searching Efficiently",
+  "theme": "Binary Search Mastery",
+  "days": [
+    {
+      "id": "day-08",
+      "day": 8,
+      "theme": "Binary Search Fundamentals",
+      "topic": "Binary Search",
+      "pattern": "Binary Search",
+      "estimatedHours": 3,
+      "objective": "Master binary search fundamentals through structured practice.",
+      "whyThisMatters": "Binary Search is one of the highest-frequency interview patterns and extends beyond searching into optimization problems.",
+      "learningGoals": [
+        "Understand search space",
+        "Implement iterative binary search",
+        "Avoid overflow in mid calculation"
+      ],
+      "concepts": [
+        "Understand search space",
+        "Implement iterative binary search",
+        "Avoid overflow in mid calculation"
+      ],
+      "videos": [
+        {
+          "title": "Binary Search Fundamentals",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w2d8-p1",
+          "title": "Binary Search",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "pattern": "Binary Search",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w2d8-p2",
+          "title": "Search Insert Position",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Binary Search",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w2d8-p3",
+          "title": "Guess Number Higher or Lower",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Binary Search",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Incorrect mid calculation",
+        "Infinite loop due to wrong boundary updates",
+        "Not identifying the monotonic property"
+      ],
+      "placementInsight": "Many interview questions disguise binary search as an optimization problem. First identify whether the answer space is monotonic.",
+      "reflectionPrompt": "What clues helped you recognize binary search as the correct approach today?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-09",
+      "day": 9,
+      "theme": "Lower Bound & Upper Bound",
+      "topic": "Binary Search",
+      "pattern": "Binary Search Variants",
+      "estimatedHours": 3,
+      "objective": "Master lower bound & upper bound through structured practice.",
+      "whyThisMatters": "Binary Search is one of the highest-frequency interview patterns and extends beyond searching into optimization problems.",
+      "learningGoals": [
+        "Lower Bound",
+        "Upper Bound",
+        "First/Last Occurrence"
+      ],
+      "concepts": [
+        "Lower Bound",
+        "Upper Bound",
+        "First/Last Occurrence"
+      ],
+      "videos": [
+        {
+          "title": "Lower Bound & Upper Bound",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w2d9-p1",
+          "title": "Find First and Last Position",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "pattern": "Binary Search Variants",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w2d9-p2",
+          "title": "Search Insert Position",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Binary Search Variants",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w2d9-p3",
+          "title": "Count Occurrences",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Binary Search Variants",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Incorrect mid calculation",
+        "Infinite loop due to wrong boundary updates",
+        "Not identifying the monotonic property"
+      ],
+      "placementInsight": "Many interview questions disguise binary search as an optimization problem. First identify whether the answer space is monotonic.",
+      "reflectionPrompt": "What clues helped you recognize binary search as the correct approach today?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-10",
+      "day": 10,
+      "theme": "Binary Search on Answers",
+      "topic": "Binary Search",
+      "pattern": "Search on Answer",
+      "estimatedHours": 3,
+      "objective": "Master binary search on answers through structured practice.",
+      "whyThisMatters": "Binary Search is one of the highest-frequency interview patterns and extends beyond searching into optimization problems.",
+      "learningGoals": [
+        "Recognize monotonic functions",
+        "Define search space",
+        "Write feasibility check"
+      ],
+      "concepts": [
+        "Recognize monotonic functions",
+        "Define search space",
+        "Write feasibility check"
+      ],
+      "videos": [
+        {
+          "title": "Binary Search on Answers",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w2d10-p1",
+          "title": "Koko Eating Bananas",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Search on Answer",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w2d10-p2",
+          "title": "Capacity To Ship Packages",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Search on Answer",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w2d10-p3",
+          "title": "Minimum Days to Make Bouquets",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Search on Answer",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Incorrect mid calculation",
+        "Infinite loop due to wrong boundary updates",
+        "Not identifying the monotonic property"
+      ],
+      "placementInsight": "Many interview questions disguise binary search as an optimization problem. First identify whether the answer space is monotonic.",
+      "reflectionPrompt": "What clues helped you recognize binary search as the correct approach today?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-11",
+      "day": 11,
+      "theme": "Rotated Sorted Arrays",
+      "topic": "Binary Search",
+      "pattern": "Modified Binary Search",
+      "estimatedHours": 3,
+      "objective": "Master rotated sorted arrays through structured practice.",
+      "whyThisMatters": "Binary Search is one of the highest-frequency interview patterns and extends beyond searching into optimization problems.",
+      "learningGoals": [
+        "Identify sorted half",
+        "Handle pivot implicitly",
+        "Edge cases"
+      ],
+      "concepts": [
+        "Identify sorted half",
+        "Handle pivot implicitly",
+        "Edge cases"
+      ],
+      "videos": [
+        {
+          "title": "Rotated Sorted Arrays",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w2d11-p1",
+          "title": "Search in Rotated Sorted Array",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Modified Binary Search",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w2d11-p2",
+          "title": "Find Minimum in Rotated Sorted Array",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Modified Binary Search",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w2d11-p3",
+          "title": "Search in Rotated Sorted Array II",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Modified Binary Search",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Incorrect mid calculation",
+        "Infinite loop due to wrong boundary updates",
+        "Not identifying the monotonic property"
+      ],
+      "placementInsight": "Many interview questions disguise binary search as an optimization problem. First identify whether the answer space is monotonic.",
+      "reflectionPrompt": "What clues helped you recognize binary search as the correct approach today?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-12",
+      "day": 12,
+      "theme": "Peak & Mountain Problems",
+      "topic": "Binary Search",
+      "pattern": "Binary Search Variants",
+      "estimatedHours": 3,
+      "objective": "Master peak & mountain problems through structured practice.",
+      "whyThisMatters": "Binary Search is one of the highest-frequency interview patterns and extends beyond searching into optimization problems.",
+      "learningGoals": [
+        "Peak element",
+        "Mountain array intuition",
+        "Neighbor comparisons"
+      ],
+      "concepts": [
+        "Peak element",
+        "Mountain array intuition",
+        "Neighbor comparisons"
+      ],
+      "videos": [
+        {
+          "title": "Peak & Mountain Problems",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w2d12-p1",
+          "title": "Find Peak Element",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Binary Search Variants",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w2d12-p2",
+          "title": "Peak Index in Mountain Array",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Binary Search Variants",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w2d12-p3",
+          "title": "Find in Mountain Array",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Binary Search Variants",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Incorrect mid calculation",
+        "Infinite loop due to wrong boundary updates",
+        "Not identifying the monotonic property"
+      ],
+      "placementInsight": "Many interview questions disguise binary search as an optimization problem. First identify whether the answer space is monotonic.",
+      "reflectionPrompt": "What clues helped you recognize binary search as the correct approach today?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-13",
+      "day": 13,
+      "theme": "Advanced Binary Search",
+      "topic": "Binary Search",
+      "pattern": "Mixed",
+      "estimatedHours": 3,
+      "objective": "Master advanced binary search through structured practice.",
+      "whyThisMatters": "Binary Search is one of the highest-frequency interview patterns and extends beyond searching into optimization problems.",
+      "learningGoals": [
+        "Matrix search",
+        "2D search",
+        "Optimization"
+      ],
+      "concepts": [
+        "Matrix search",
+        "2D search",
+        "Optimization"
+      ],
+      "videos": [
+        {
+          "title": "Advanced Binary Search",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w2d13-p1",
+          "title": "Search a 2D Matrix",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Mixed",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w2d13-p2",
+          "title": "Median of Two Sorted Arrays",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Mixed",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w2d13-p3",
+          "title": "Split Array Largest Sum",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Mixed",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Incorrect mid calculation",
+        "Infinite loop due to wrong boundary updates",
+        "Not identifying the monotonic property"
+      ],
+      "placementInsight": "Many interview questions disguise binary search as an optimization problem. First identify whether the answer space is monotonic.",
+      "reflectionPrompt": "What clues helped you recognize binary search as the correct approach today?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-14",
+      "day": 14,
+      "theme": "Weekly Revision & Mock",
+      "topic": "Binary Search",
+      "pattern": "Revision",
+      "estimatedHours": 3,
+      "objective": "Master weekly revision & mock through structured practice.",
+      "whyThisMatters": "Binary Search is one of the highest-frequency interview patterns and extends beyond searching into optimization problems.",
+      "learningGoals": [
+        "Revise patterns",
+        "Timed solving",
+        "Mistake analysis"
+      ],
+      "concepts": [
+        "Revise patterns",
+        "Timed solving",
+        "Mistake analysis"
+      ],
+      "videos": [
+        {
+          "title": "Weekly Revision & Mock",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w2d14-p1",
+          "title": "Re-solve Koko Eating Bananas",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Revision",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w2d14-p2",
+          "title": "Re-solve Rotated Array Search",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Revision",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w2d14-p3",
+          "title": "Mock: 2 Medium + 1 Hard",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Revision",
+          "why": "Strengthens understanding of the day's core binary search pattern.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Incorrect mid calculation",
+        "Infinite loop due to wrong boundary updates",
+        "Not identifying the monotonic property"
+      ],
+      "placementInsight": "Many interview questions disguise binary search as an optimization problem. First identify whether the answer space is monotonic.",
+      "reflectionPrompt": "What clues helped you recognize binary search as the correct approach today?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    }
+  ],
+  "weeklyTakeaways": [
+    "Recognize monotonic search spaces",
+    "Apply binary search beyond sorted arrays",
+    "Avoid common implementation bugs"
+  ]
+}

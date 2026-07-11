@@ -1,0 +1,43 @@
+[
+  {
+    "id": "ach-first-steps",
+    "title": "First Steps",
+    "description": "Complete your first day in any track.",
+    "category": "completion",
+    "threshold": 1,
+    "icon": "Footprints"
+  },
+  {
+    "id": "ach-array-novice",
+    "title": "Array Novice",
+    "description": "Solve 2 problems under the 'Arrays & Hashing' pattern.",
+    "category": "problems_pattern",
+    "targetPattern": "Arrays & Hashing",
+    "threshold": 2,
+    "icon": "Grid"
+  },
+  {
+    "id": "ach-grinder-lite",
+    "title": "LeetCode Beginner",
+    "description": "Solve a total of 3 coding problems.",
+    "category": "problems",
+    "threshold": 3,
+    "icon": "Award"
+  },
+  {
+    "id": "ach-streak-three",
+    "title": "Consistent Learner",
+    "description": "Achieve a learning streak of 3 days.",
+    "category": "streak",
+    "threshold": 3,
+    "icon": "Flame"
+  },
+  {
+    "id": "ach-hour-studied",
+    "title": "Deep Focus",
+    "description": "Accumulate 60 minutes of study time.",
+    "category": "study_time",
+    "threshold": 60,
+    "icon": "Clock"
+  }
+]

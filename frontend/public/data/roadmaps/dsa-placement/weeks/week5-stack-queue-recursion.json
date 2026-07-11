@@ -1,0 +1,112 @@
+{
+  "week": 5,
+  "title": "Recursive Thinking",
+  "theme": "Stack, Queue & Recursion",
+  "days": [
+    {
+      "id": "day-29",
+      "day": 29,
+      "theme": "Stack Basics",
+      "topic": "Stack, Queue & Recursion",
+      "pattern": "Stack Basics",
+      "estimatedHours": 3,
+      "videos": [
+        {
+          "title": "Stack Basics",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": []
+    },
+    {
+      "id": "day-30",
+      "day": 30,
+      "theme": "Monotonic Stack",
+      "topic": "Stack, Queue & Recursion",
+      "pattern": "Monotonic Stack",
+      "estimatedHours": 3,
+      "videos": [
+        {
+          "title": "Monotonic Stack",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": []
+    },
+    {
+      "id": "day-31",
+      "day": 31,
+      "theme": "Queue & Deque",
+      "topic": "Stack, Queue & Recursion",
+      "pattern": "Queue & Deque",
+      "estimatedHours": 3,
+      "videos": [
+        {
+          "title": "Queue & Deque",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": []
+    },
+    {
+      "id": "day-32",
+      "day": 32,
+      "theme": "Recursion Fundamentals",
+      "topic": "Stack, Queue & Recursion",
+      "pattern": "Recursion Fundamentals",
+      "estimatedHours": 3,
+      "videos": [
+        {
+          "title": "Recursion Fundamentals",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": []
+    },
+    {
+      "id": "day-33",
+      "day": 33,
+      "theme": "Backtracking Basics",
+      "topic": "Stack, Queue & Recursion",
+      "pattern": "Backtracking Basics",
+      "estimatedHours": 3,
+      "videos": [
+        {
+          "title": "Backtracking Basics",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": []
+    },
+    {
+      "id": "day-34",
+      "day": 34,
+      "theme": "Combination & Permutation",
+      "topic": "Stack, Queue & Recursion",
+      "pattern": "Combination & Permutation",
+      "estimatedHours": 3,
+      "videos": [
+        {
+          "title": "Combination & Permutation",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": []
+    },
+    {
+      "id": "day-35",
+      "day": 35,
+      "theme": "Weekly Revision & Mock",
+      "topic": "Stack, Queue & Recursion",
+      "pattern": "Weekly Revision & Mock",
+      "estimatedHours": 3,
+      "videos": [
+        {
+          "title": "Weekly Revision & Mock",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": []
+    }
+  ]
+}

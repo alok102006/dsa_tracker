@@ -1,0 +1,601 @@
+{
+  "week": 7,
+  "title": "Graph Exploration",
+  "theme": "Heaps & Graph Fundamentals",
+  "days": [
+    {
+      "id": "day-43",
+      "day": 43,
+      "theme": "Heap Basics",
+      "topic": "Heaps & Graphs",
+      "pattern": "Heap",
+      "estimatedHours": 3,
+      "objective": "Develop confidence in heap basics for coding interviews.",
+      "whyThisMatters": "Heaps and graphs are among the most frequently tested interview topics in product-based companies.",
+      "prerequisites": [
+        "Trees",
+        "Recursion",
+        "Queue"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 0
+      },
+      "learningGoals": [
+        "Min Heap",
+        "Max Heap",
+        "Priority Queue"
+      ],
+      "concepts": [
+        "Min Heap",
+        "Max Heap",
+        "Priority Queue"
+      ],
+      "videos": [
+        {
+          "title": "Heap Basics",
+          "channel": "Take U Forward (Striver)",
+          "duration": "35-50 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w7d43p1",
+          "title": "Kth Largest Element in an Array",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "pattern": "Heap",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w7d43p2",
+          "title": "Last Stone Weight",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Heap",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w7d43p3",
+          "title": "Top K Frequent Elements",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Heap",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Choosing DFS when BFS is more appropriate",
+        "Forgetting the visited array",
+        "Using the wrong heap ordering"
+      ],
+      "placementInsight": "Before coding, identify whether the problem is asking for traversal, connectivity, shortest path, or ordering.",
+      "reflectionPrompt": "What clue helped you identify today's graph or heap pattern?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-44",
+      "day": 44,
+      "theme": "Priority Queue Applications",
+      "topic": "Heaps & Graphs",
+      "pattern": "Priority Queue",
+      "estimatedHours": 3,
+      "objective": "Develop confidence in priority queue applications for coding interviews.",
+      "whyThisMatters": "Heaps and graphs are among the most frequently tested interview topics in product-based companies.",
+      "prerequisites": [
+        "Trees",
+        "Recursion",
+        "Queue"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 0
+      },
+      "learningGoals": [
+        "Custom comparators",
+        "Top K",
+        "Scheduling"
+      ],
+      "concepts": [
+        "Custom comparators",
+        "Top K",
+        "Scheduling"
+      ],
+      "videos": [
+        {
+          "title": "Priority Queue Applications",
+          "channel": "Take U Forward (Striver)",
+          "duration": "35-50 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w7d44p1",
+          "title": "K Closest Points to Origin",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "pattern": "Priority Queue",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w7d44p2",
+          "title": "Task Scheduler",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Priority Queue",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w7d44p3",
+          "title": "Find Median from Data Stream",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Priority Queue",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Choosing DFS when BFS is more appropriate",
+        "Forgetting the visited array",
+        "Using the wrong heap ordering"
+      ],
+      "placementInsight": "Before coding, identify whether the problem is asking for traversal, connectivity, shortest path, or ordering.",
+      "reflectionPrompt": "What clue helped you identify today's graph or heap pattern?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-45",
+      "day": 45,
+      "theme": "Graph Basics",
+      "topic": "Heaps & Graphs",
+      "pattern": "Graph Traversal",
+      "estimatedHours": 3,
+      "objective": "Develop confidence in graph basics for coding interviews.",
+      "whyThisMatters": "Heaps and graphs are among the most frequently tested interview topics in product-based companies.",
+      "prerequisites": [
+        "Trees",
+        "Recursion",
+        "Queue"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 0
+      },
+      "learningGoals": [
+        "Adjacency list",
+        "DFS",
+        "BFS"
+      ],
+      "concepts": [
+        "Adjacency list",
+        "DFS",
+        "BFS"
+      ],
+      "videos": [
+        {
+          "title": "Graph Basics",
+          "channel": "Take U Forward (Striver)",
+          "duration": "35-50 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w7d45p1",
+          "title": "Find if Path Exists in Graph",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Graph Traversal",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w7d45p2",
+          "title": "Number of Provinces",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Graph Traversal",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w7d45p3",
+          "title": "Keys and Rooms",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Graph Traversal",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Choosing DFS when BFS is more appropriate",
+        "Forgetting the visited array",
+        "Using the wrong heap ordering"
+      ],
+      "placementInsight": "Before coding, identify whether the problem is asking for traversal, connectivity, shortest path, or ordering.",
+      "reflectionPrompt": "What clue helped you identify today's graph or heap pattern?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-46",
+      "day": 46,
+      "theme": "Breadth First Search",
+      "topic": "Heaps & Graphs",
+      "pattern": "BFS",
+      "estimatedHours": 3,
+      "objective": "Develop confidence in breadth first search for coding interviews.",
+      "whyThisMatters": "Heaps and graphs are among the most frequently tested interview topics in product-based companies.",
+      "prerequisites": [
+        "Trees",
+        "Recursion",
+        "Queue"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 0
+      },
+      "learningGoals": [
+        "Queue traversal",
+        "Visited array",
+        "Shortest path intuition"
+      ],
+      "concepts": [
+        "Queue traversal",
+        "Visited array",
+        "Shortest path intuition"
+      ],
+      "videos": [
+        {
+          "title": "Breadth First Search",
+          "channel": "Take U Forward (Striver)",
+          "duration": "35-50 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w7d46p1",
+          "title": "Binary Tree Level Order Traversal",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "BFS",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w7d46p2",
+          "title": "Rotting Oranges",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "BFS",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w7d46p3",
+          "title": "01 Matrix",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "BFS",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Choosing DFS when BFS is more appropriate",
+        "Forgetting the visited array",
+        "Using the wrong heap ordering"
+      ],
+      "placementInsight": "Before coding, identify whether the problem is asking for traversal, connectivity, shortest path, or ordering.",
+      "reflectionPrompt": "What clue helped you identify today's graph or heap pattern?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-47",
+      "day": 47,
+      "theme": "Depth First Search",
+      "topic": "Heaps & Graphs",
+      "pattern": "DFS",
+      "estimatedHours": 3,
+      "objective": "Develop confidence in depth first search for coding interviews.",
+      "whyThisMatters": "Heaps and graphs are among the most frequently tested interview topics in product-based companies.",
+      "prerequisites": [
+        "Trees",
+        "Recursion",
+        "Queue"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 0
+      },
+      "learningGoals": [
+        "Recursive DFS",
+        "Iterative DFS",
+        "Connected components"
+      ],
+      "concepts": [
+        "Recursive DFS",
+        "Iterative DFS",
+        "Connected components"
+      ],
+      "videos": [
+        {
+          "title": "Depth First Search",
+          "channel": "Take U Forward (Striver)",
+          "duration": "35-50 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w7d47p1",
+          "title": "Number of Islands",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "DFS",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w7d47p2",
+          "title": "Max Area of Island",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "DFS",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w7d47p3",
+          "title": "Clone Graph",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "DFS",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Choosing DFS when BFS is more appropriate",
+        "Forgetting the visited array",
+        "Using the wrong heap ordering"
+      ],
+      "placementInsight": "Before coding, identify whether the problem is asking for traversal, connectivity, shortest path, or ordering.",
+      "reflectionPrompt": "What clue helped you identify today's graph or heap pattern?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-48",
+      "day": 48,
+      "theme": "Topological Thinking",
+      "topic": "Heaps & Graphs",
+      "pattern": "Topological Sort",
+      "estimatedHours": 3,
+      "objective": "Develop confidence in topological thinking for coding interviews.",
+      "whyThisMatters": "Heaps and graphs are among the most frequently tested interview topics in product-based companies.",
+      "prerequisites": [
+        "Trees",
+        "Recursion",
+        "Queue"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 0
+      },
+      "learningGoals": [
+        "Indegree",
+        "DAG",
+        "Kahn's Algorithm"
+      ],
+      "concepts": [
+        "Indegree",
+        "DAG",
+        "Kahn's Algorithm"
+      ],
+      "videos": [
+        {
+          "title": "Topological Thinking",
+          "channel": "Take U Forward (Striver)",
+          "duration": "35-50 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w7d48p1",
+          "title": "Course Schedule",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Topological Sort",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w7d48p2",
+          "title": "Course Schedule II",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Topological Sort",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w7d48p3",
+          "title": "Alien Dictionary",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Topological Sort",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Choosing DFS when BFS is more appropriate",
+        "Forgetting the visited array",
+        "Using the wrong heap ordering"
+      ],
+      "placementInsight": "Before coding, identify whether the problem is asking for traversal, connectivity, shortest path, or ordering.",
+      "reflectionPrompt": "What clue helped you identify today's graph or heap pattern?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-49",
+      "day": 49,
+      "theme": "Weekly Revision & Mock",
+      "topic": "Heaps & Graphs",
+      "pattern": "Revision",
+      "estimatedHours": 3,
+      "objective": "Develop confidence in weekly revision & mock for coding interviews.",
+      "whyThisMatters": "Heaps and graphs are among the most frequently tested interview topics in product-based companies.",
+      "prerequisites": [
+        "Trees",
+        "Recursion",
+        "Queue"
+      ],
+      "dailyTarget": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 0
+      },
+      "learningGoals": [
+        "Review heaps",
+        "Review graphs",
+        "Timed mock"
+      ],
+      "concepts": [
+        "Review heaps",
+        "Review graphs",
+        "Timed mock"
+      ],
+      "videos": [
+        {
+          "title": "Weekly Revision & Mock",
+          "channel": "Take U Forward (Striver)",
+          "duration": "35-50 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w7d49p1",
+          "title": "Re-solve Top K Frequent Elements",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Revision",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w7d49p2",
+          "title": "Re-solve Number of Islands",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Revision",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w7d49p3",
+          "title": "Mock: 2 Medium + 1 Hard",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Revision",
+          "why": "Builds mastery of today's core pattern.",
+          "estimatedMinutes": 35,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Choosing DFS when BFS is more appropriate",
+        "Forgetting the visited array",
+        "Using the wrong heap ordering"
+      ],
+      "placementInsight": "Before coding, identify whether the problem is asking for traversal, connectivity, shortest path, or ordering.",
+      "reflectionPrompt": "What clue helped you identify today's graph or heap pattern?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    }
+  ],
+  "weeklyTakeaways": [
+    "Master Priority Queue usage",
+    "Recognize DFS vs BFS",
+    "Understand graph representations",
+    "Solve introductory graph interview problems"
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "week": 4,
+  "title": "Pointer Manipulation",
+  "theme": "Linked Lists",
+  "days": [
+    {
+      "id": "day-22",
+      "day": 22,
+      "theme": "Linked List Basics",
+      "topic": "Linked Lists",
+      "pattern": "Traversal",
+      "estimatedHours": 3,
+      "objective": "Master linked list basics using clean pointer manipulation.",
+      "whyThisMatters": "Linked Lists test pointer logic and are frequently combined with stacks, queues, and recursion in interviews.",
+      "learningGoals": [
+        "Node structure",
+        "Traversal",
+        "Insertion/Deletion"
+      ],
+      "concepts": [
+        "Node structure",
+        "Traversal",
+        "Insertion/Deletion"
+      ],
+      "videos": [
+        {
+          "title": "Linked List Basics",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w4d22p1",
+          "title": "Linked List Cycle",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "pattern": "Traversal",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w4d22p2",
+          "title": "Design Linked List",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Traversal",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w4d22p3",
+          "title": "Reverse Linked List",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Traversal",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Losing node references",
+        "Incorrect null checks",
+        "Forgetting dummy nodes"
+      ],
+      "placementInsight": "When modifying linked lists, draw the pointers first before writing code.",
+      "reflectionPrompt": "Which pointer movement was hardest to visualize today?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-23",
+      "day": 23,
+      "theme": "Fast & Slow Pointers",
+      "topic": "Linked Lists",
+      "pattern": "Fast-Slow Pointer",
+      "estimatedHours": 3,
+      "objective": "Master fast & slow pointers using clean pointer manipulation.",
+      "whyThisMatters": "Linked Lists test pointer logic and are frequently combined with stacks, queues, and recursion in interviews.",
+      "learningGoals": [
+        "Middle node",
+        "Cycle detection",
+        "Pointer speeds"
+      ],
+      "concepts": [
+        "Middle node",
+        "Cycle detection",
+        "Pointer speeds"
+      ],
+      "videos": [
+        {
+          "title": "Fast & Slow Pointers",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w4d23p1",
+          "title": "Middle of the Linked List",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "pattern": "Fast-Slow Pointer",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w4d23p2",
+          "title": "Linked List Cycle",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Fast-Slow Pointer",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w4d23p3",
+          "title": "Palindrome Linked List",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Fast-Slow Pointer",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Losing node references",
+        "Incorrect null checks",
+        "Forgetting dummy nodes"
+      ],
+      "placementInsight": "When modifying linked lists, draw the pointers first before writing code.",
+      "reflectionPrompt": "Which pointer movement was hardest to visualize today?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-24",
+      "day": 24,
+      "theme": "Reversing Linked Lists",
+      "topic": "Linked Lists",
+      "pattern": "Reversal",
+      "estimatedHours": 3,
+      "objective": "Master reversing linked lists using clean pointer manipulation.",
+      "whyThisMatters": "Linked Lists test pointer logic and are frequently combined with stacks, queues, and recursion in interviews.",
+      "learningGoals": [
+        "Iterative reverse",
+        "Recursive reverse",
+        "Pointer updates"
+      ],
+      "concepts": [
+        "Iterative reverse",
+        "Recursive reverse",
+        "Pointer updates"
+      ],
+      "videos": [
+        {
+          "title": "Reversing Linked Lists",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w4d24p1",
+          "title": "Reverse Linked List",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "pattern": "Reversal",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w4d24p2",
+          "title": "Reverse Linked List II",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Reversal",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w4d24p3",
+          "title": "Swap Nodes in Pairs",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Reversal",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Losing node references",
+        "Incorrect null checks",
+        "Forgetting dummy nodes"
+      ],
+      "placementInsight": "When modifying linked lists, draw the pointers first before writing code.",
+      "reflectionPrompt": "Which pointer movement was hardest to visualize today?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-25",
+      "day": 25,
+      "theme": "Merge & Sort Lists",
+      "topic": "Linked Lists",
+      "pattern": "Merge",
+      "estimatedHours": 3,
+      "objective": "Master merge & sort lists using clean pointer manipulation.",
+      "whyThisMatters": "Linked Lists test pointer logic and are frequently combined with stacks, queues, and recursion in interviews.",
+      "learningGoals": [
+        "Merge sorted lists",
+        "Dummy node",
+        "Merge strategy"
+      ],
+      "concepts": [
+        "Merge sorted lists",
+        "Dummy node",
+        "Merge strategy"
+      ],
+      "videos": [
+        {
+          "title": "Merge & Sort Lists",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w4d25p1",
+          "title": "Merge Two Sorted Lists",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Merge",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w4d25p2",
+          "title": "Merge k Sorted Lists",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Merge",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w4d25p3",
+          "title": "Sort List",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Merge",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Losing node references",
+        "Incorrect null checks",
+        "Forgetting dummy nodes"
+      ],
+      "placementInsight": "When modifying linked lists, draw the pointers first before writing code.",
+      "reflectionPrompt": "Which pointer movement was hardest to visualize today?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-26",
+      "day": 26,
+      "theme": "Removing Nodes",
+      "topic": "Linked Lists",
+      "pattern": "Deletion",
+      "estimatedHours": 3,
+      "objective": "Master removing nodes using clean pointer manipulation.",
+      "whyThisMatters": "Linked Lists test pointer logic and are frequently combined with stacks, queues, and recursion in interviews.",
+      "learningGoals": [
+        "Nth from end",
+        "Duplicates",
+        "Dummy node"
+      ],
+      "concepts": [
+        "Nth from end",
+        "Duplicates",
+        "Dummy node"
+      ],
+      "videos": [
+        {
+          "title": "Removing Nodes",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w4d26p1",
+          "title": "Remove Nth Node From End",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Deletion",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w4d26p2",
+          "title": "Delete Duplicates",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Deletion",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w4d26p3",
+          "title": "Remove Linked List Elements",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Deletion",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Losing node references",
+        "Incorrect null checks",
+        "Forgetting dummy nodes"
+      ],
+      "placementInsight": "When modifying linked lists, draw the pointers first before writing code.",
+      "reflectionPrompt": "Which pointer movement was hardest to visualize today?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-27",
+      "day": 27,
+      "theme": "Advanced Linked List",
+      "topic": "Linked Lists",
+      "pattern": "Mixed",
+      "estimatedHours": 3,
+      "objective": "Master advanced linked list using clean pointer manipulation.",
+      "whyThisMatters": "Linked Lists test pointer logic and are frequently combined with stacks, queues, and recursion in interviews.",
+      "learningGoals": [
+        "Random pointers",
+        "Intersection",
+        "LRU intuition"
+      ],
+      "concepts": [
+        "Random pointers",
+        "Intersection",
+        "LRU intuition"
+      ],
+      "videos": [
+        {
+          "title": "Advanced Linked List",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w4d27p1",
+          "title": "Intersection of Two Linked Lists",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Mixed",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w4d27p2",
+          "title": "Copy List with Random Pointer",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Mixed",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w4d27p3",
+          "title": "LRU Cache",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Mixed",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Losing node references",
+        "Incorrect null checks",
+        "Forgetting dummy nodes"
+      ],
+      "placementInsight": "When modifying linked lists, draw the pointers first before writing code.",
+      "reflectionPrompt": "Which pointer movement was hardest to visualize today?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-28",
+      "day": 28,
+      "theme": "Weekly Revision & Mock",
+      "topic": "Linked Lists",
+      "pattern": "Revision",
+      "estimatedHours": 3,
+      "objective": "Master weekly revision & mock using clean pointer manipulation.",
+      "whyThisMatters": "Linked Lists test pointer logic and are frequently combined with stacks, queues, and recursion in interviews.",
+      "learningGoals": [
+        "Review all patterns",
+        "Timed practice",
+        "Mistake review"
+      ],
+      "concepts": [
+        "Review all patterns",
+        "Timed practice",
+        "Mistake review"
+      ],
+      "videos": [
+        {
+          "title": "Weekly Revision & Mock",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "practice": [
+        {
+          "id": "w4d28p1",
+          "title": "Re-solve Reverse Linked List",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Revision",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w4d28p2",
+          "title": "Re-solve Remove Nth Node",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Revision",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "id": "w4d28p3",
+          "title": "Mock: 2 Medium + 1 Hard",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "pattern": "Revision",
+          "why": "Builds confidence with linked list pointer manipulation.",
+          "estimatedMinutes": 30,
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Losing node references",
+        "Incorrect null checks",
+        "Forgetting dummy nodes"
+      ],
+      "placementInsight": "When modifying linked lists, draw the pointers first before writing code.",
+      "reflectionPrompt": "Which pointer movement was hardest to visualize today?",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    }
+  ],
+  "weeklyTakeaways": [
+    "Master pointer manipulation",
+    "Use dummy nodes effectively",
+    "Recognize fast-slow pointer patterns"
+  ]
+}

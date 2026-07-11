@@ -1,0 +1,211 @@
+{
+  "id": "dsa-placement",
+  "title": "DSA Placement Bootcamp",
+  "description": "Master crucial Data Structures & Algorithms concepts for tech interviews.",
+  "version": "1.0.0",
+  "weeks": [
+    {
+      "id": "week-arrays-hashing",
+      "weekNumber": 1,
+      "title": "Arrays & Hashing",
+      "days": [
+        {
+          "id": "day-arrays-01",
+          "dayNumber": 1,
+          "topic": "Contains Duplicate & Anagrams",
+          "difficulty": "Easy",
+          "estimatedTime": "1.5 hours",
+          "objective": "Understand how hash sets and hash maps can optimize search operations from O(N^2) to O(N).",
+          "learningGoals": [
+            "Check for duplicates in an array efficiently using HashSets.",
+            "Compare character frequencies of strings using HashMaps.",
+            "Analyze time and space complexity of hashing methods."
+          ],
+          "resources": [
+            {
+              "id": "res-dup-video",
+              "type": "Video",
+              "title": "Contains Duplicate - Leetcode 217",
+              "channel": "NeetCode",
+              "duration": "08:15",
+              "url": "https://www.youtube.com/watch?v=3OamzN90kDg"
+            },
+            {
+              "id": "res-anagram-video",
+              "type": "Video",
+              "title": "Valid Anagram - Leetcode 242",
+              "channel": "NeetCode",
+              "duration": "10:40",
+              "url": "https://www.youtube.com/watch?v=g8R1tkOZ4_c"
+            },
+            {
+              "id": "res-hashing-cheatsheet",
+              "type": "Cheat Sheet",
+              "title": "Hashing Complexity & Operations",
+              "url": "https://quickref.me/java"
+            }
+          ],
+          "problems": [
+            {
+              "id": "prob-contains-dup",
+              "title": "Contains Duplicate",
+              "platform": "LeetCode",
+              "difficulty": "Easy",
+              "url": "https://leetcode.com/problems/contains-duplicate/",
+              "pattern": "Arrays & Hashing",
+              "estimatedSolvingTime": 15,
+              "companies": ["Google", "Amazon", "Microsoft"]
+            },
+            {
+              "id": "prob-valid-anagram",
+              "title": "Valid Anagram",
+              "platform": "LeetCode",
+              "difficulty": "Easy",
+              "url": "https://leetcode.com/problems/valid-anagram/",
+              "pattern": "Arrays & Hashing",
+              "estimatedSolvingTime": 15,
+              "companies": ["Uber", "Bloomberg"]
+            }
+          ]
+        },
+        {
+          "id": "day-arrays-02",
+          "dayNumber": 2,
+          "topic": "Two Sum & Group Anagrams",
+          "difficulty": "Medium",
+          "estimatedTime": "2 hours",
+          "objective": "Apply hashing to find pairs and group items with common characteristics.",
+          "learningGoals": [
+            "Solve Two Sum using single-pass hash map in O(N) time.",
+            "Group words by sorted representation using mapping lists."
+          ],
+          "resources": [
+            {
+              "id": "res-twosum-video",
+              "type": "Video",
+              "title": "Two Sum - HashMap Approach",
+              "channel": "NeetCode",
+              "duration": "09:30",
+              "url": "https://www.youtube.com/watch?v=KLlXCFG5TkA"
+            },
+            {
+              "id": "res-group-video",
+              "type": "Video",
+              "title": "Group Anagrams - Leetcode 49",
+              "channel": "NeetCode",
+              "duration": "12:15",
+              "url": "https://www.youtube.com/watch?v=vzdNOK2oB2E"
+            }
+          ],
+          "problems": [
+            {
+              "id": "prob-twosum",
+              "title": "Two Sum",
+              "platform": "LeetCode",
+              "difficulty": "Easy",
+              "url": "https://leetcode.com/problems/two-sum/",
+              "pattern": "Arrays & Hashing",
+              "estimatedSolvingTime": 20,
+              "companies": ["Apple", "Meta", "Google"]
+            },
+            {
+              "id": "prob-group-anagrams",
+              "title": "Group Anagrams",
+              "platform": "LeetCode",
+              "difficulty": "Medium",
+              "url": "https://leetcode.com/problems/group-anagrams/",
+              "pattern": "Arrays & Hashing",
+              "estimatedSolvingTime": 35,
+              "companies": ["Amazon", "Salesforce"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "week-pointers-window",
+      "weekNumber": 2,
+      "title": "Two Pointers & Sliding Window",
+      "days": [
+        {
+          "id": "day-pointers-03",
+          "dayNumber": 3,
+          "topic": "Valid Palindrome & Two Sum II",
+          "difficulty": "Easy",
+          "estimatedTime": "1.5 hours",
+          "objective": "Understand how double pointer indexes traverse arrays from both ends to save memory.",
+          "learningGoals": [
+            "Check string palindromes using two pointer comparison (ignoring alpha-numeric cases).",
+            "Solve Two Sum with a sorted array using left/right boundary pointers."
+          ],
+          "resources": [
+            {
+              "id": "res-palindrome-video",
+              "type": "Video",
+              "title": "Valid Palindrome - Leetcode 125",
+              "channel": "NeetCode",
+              "duration": "10:10",
+              "url": "https://www.youtube.com/watch?v=XXpD5AJIS-8"
+            }
+          ],
+          "problems": [
+            {
+              "id": "prob-valid-palindrome",
+              "title": "Valid Palindrome",
+              "platform": "LeetCode",
+              "difficulty": "Easy",
+              "url": "https://leetcode.com/problems/valid-palindrome/",
+              "pattern": "Two Pointers",
+              "estimatedSolvingTime": 15,
+              "companies": ["Microsoft", "Meta"]
+            },
+            {
+              "id": "prob-twosum2",
+              "title": "Two Sum II - Input Array Is Sorted",
+              "platform": "LeetCode",
+              "difficulty": "Medium",
+              "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+              "pattern": "Two Pointers",
+              "estimatedSolvingTime": 25,
+              "companies": ["Amazon"]
+            }
+          ]
+        },
+        {
+          "id": "day-window-04",
+          "dayNumber": 4,
+          "topic": "Best Time to Buy and Sell Stock",
+          "difficulty": "Easy",
+          "estimatedTime": "1.5 hours",
+          "objective": "Master the sliding window technique to scan ranges dynamically.",
+          "learningGoals": [
+            "Maintain min price while calculating max profit dynamically.",
+            "Solve sub-array range maximums in linear time."
+          ],
+          "resources": [
+            {
+              "id": "res-stock-video",
+              "type": "Video",
+              "title": "Best Time to Buy & Sell Stock",
+              "channel": "NeetCode",
+              "duration": "11:20",
+              "url": "https://www.youtube.com/watch?v=1pkOgXD63yU"
+            }
+          ],
+          "problems": [
+            {
+              "id": "prob-buy-sell-stock",
+              "title": "Best Time to Buy and Sell Stock",
+              "platform": "LeetCode",
+              "difficulty": "Easy",
+              "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+              "pattern": "Sliding Window",
+              "estimatedSolvingTime": 20,
+              "companies": ["Google", "Amazon", "Bloomberg"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

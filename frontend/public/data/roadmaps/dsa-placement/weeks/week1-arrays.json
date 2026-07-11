@@ -1,0 +1,391 @@
+{
+  "week": 1,
+  "title": "Arrays Fundamentals",
+  "days": [
+    {
+      "id": "day-01",
+      "day": 1,
+      "topic": "Time Complexity & Array Basics",
+      "pattern": "Array Traversal",
+      "estimatedHours": 3,
+      "objective": "Build a strong understanding of time complexity & array basics and apply it to interview-style problems.",
+      "learningGoals": [
+        "Understand the Array Traversal pattern",
+        "Explain brute force vs optimized approach",
+        "Write clean Java solutions"
+      ],
+      "videos": [
+        {
+          "title": "Time Complexity & Array Basics",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED_WITH_CURATED_LINK"
+        }
+      ],
+      "practice": [
+        {
+          "title": "Find Largest Element",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "title": "Second Largest",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "title": "Check if Array is Sorted",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Jumping to code before understanding the approach",
+        "Ignoring edge cases",
+        "Not analyzing time complexity"
+      ],
+      "reflectionPrompt": "What pattern did you learn today and when would you use it?",
+      "placementInsight": "Focus on recognizing the pattern rather than memorizing the solution.",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-02",
+      "day": 2,
+      "topic": "Searching & Basic Array Operations",
+      "pattern": "Linear Search",
+      "estimatedHours": 3,
+      "objective": "Build a strong understanding of searching & basic array operations and apply it to interview-style problems.",
+      "learningGoals": [
+        "Understand the Linear Search pattern",
+        "Explain brute force vs optimized approach",
+        "Write clean Java solutions"
+      ],
+      "videos": [
+        {
+          "title": "Searching & Basic Array Operations",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED_WITH_CURATED_LINK"
+        }
+      ],
+      "practice": [
+        {
+          "title": "Linear Search",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "title": "Remove Duplicates from Sorted Array",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "title": "Move Zeroes",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Jumping to code before understanding the approach",
+        "Ignoring edge cases",
+        "Not analyzing time complexity"
+      ],
+      "reflectionPrompt": "What pattern did you learn today and when would you use it?",
+      "placementInsight": "Focus on recognizing the pattern rather than memorizing the solution.",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-03",
+      "day": 3,
+      "topic": "Two Pointers",
+      "pattern": "Two Pointers",
+      "estimatedHours": 3,
+      "objective": "Build a strong understanding of two pointers and apply it to interview-style problems.",
+      "learningGoals": [
+        "Understand the Two Pointers pattern",
+        "Explain brute force vs optimized approach",
+        "Write clean Java solutions"
+      ],
+      "videos": [
+        {
+          "title": "Two Pointers",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED_WITH_CURATED_LINK"
+        }
+      ],
+      "practice": [
+        {
+          "title": "Two Sum",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "title": "Merge Sorted Array",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "title": "Squares of a Sorted Array",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Jumping to code before understanding the approach",
+        "Ignoring edge cases",
+        "Not analyzing time complexity"
+      ],
+      "reflectionPrompt": "What pattern did you learn today and when would you use it?",
+      "placementInsight": "Focus on recognizing the pattern rather than memorizing the solution.",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-04",
+      "day": 4,
+      "topic": "Prefix Sum",
+      "pattern": "Prefix Sum",
+      "estimatedHours": 3,
+      "objective": "Build a strong understanding of prefix sum and apply it to interview-style problems.",
+      "learningGoals": [
+        "Understand the Prefix Sum pattern",
+        "Explain brute force vs optimized approach",
+        "Write clean Java solutions"
+      ],
+      "videos": [
+        {
+          "title": "Prefix Sum",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED_WITH_CURATED_LINK"
+        }
+      ],
+      "practice": [
+        {
+          "title": "Running Sum of 1D Array",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "title": "Find Pivot Index",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "title": "Range Sum Query - Immutable",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Jumping to code before understanding the approach",
+        "Ignoring edge cases",
+        "Not analyzing time complexity"
+      ],
+      "reflectionPrompt": "What pattern did you learn today and when would you use it?",
+      "placementInsight": "Focus on recognizing the pattern rather than memorizing the solution.",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-05",
+      "day": 5,
+      "topic": "Sliding Window",
+      "pattern": "Sliding Window",
+      "estimatedHours": 3,
+      "objective": "Build a strong understanding of sliding window and apply it to interview-style problems.",
+      "learningGoals": [
+        "Understand the Sliding Window pattern",
+        "Explain brute force vs optimized approach",
+        "Write clean Java solutions"
+      ],
+      "videos": [
+        {
+          "title": "Sliding Window",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED_WITH_CURATED_LINK"
+        }
+      ],
+      "practice": [
+        {
+          "title": "Maximum Average Subarray I",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "title": "Maximum Consecutive Ones",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "title": "Minimum Size Subarray Sum",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Jumping to code before understanding the approach",
+        "Ignoring edge cases",
+        "Not analyzing time complexity"
+      ],
+      "reflectionPrompt": "What pattern did you learn today and when would you use it?",
+      "placementInsight": "Focus on recognizing the pattern rather than memorizing the solution.",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-06",
+      "day": 6,
+      "topic": "Kadane's Algorithm",
+      "pattern": "Dynamic Array",
+      "estimatedHours": 3,
+      "objective": "Build a strong understanding of kadane's algorithm and apply it to interview-style problems.",
+      "learningGoals": [
+        "Understand the Dynamic Array pattern",
+        "Explain brute force vs optimized approach",
+        "Write clean Java solutions"
+      ],
+      "videos": [
+        {
+          "title": "Kadane's Algorithm",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED_WITH_CURATED_LINK"
+        }
+      ],
+      "practice": [
+        {
+          "title": "Maximum Subarray",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "title": "Best Time to Buy and Sell Stock",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "title": "Maximum Product Subarray",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Jumping to code before understanding the approach",
+        "Ignoring edge cases",
+        "Not analyzing time complexity"
+      ],
+      "reflectionPrompt": "What pattern did you learn today and when would you use it?",
+      "placementInsight": "Focus on recognizing the pattern rather than memorizing the solution.",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "id": "day-07",
+      "day": 7,
+      "topic": "Weekly Revision & Mock",
+      "pattern": "Revision",
+      "estimatedHours": 3,
+      "objective": "Build a strong understanding of weekly revision & mock and apply it to interview-style problems.",
+      "learningGoals": [
+        "Understand the Revision pattern",
+        "Explain brute force vs optimized approach",
+        "Write clean Java solutions"
+      ],
+      "videos": [
+        {
+          "title": "Weekly Revision & Mock",
+          "channel": "Take U Forward (Striver)",
+          "duration": "30-45 min",
+          "url": "TO_BE_FILLED_WITH_CURATED_LINK"
+        }
+      ],
+      "practice": [
+        {
+          "title": "Re-solve: Two Sum",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "title": "Re-solve: Maximum Subarray",
+          "platform": "LeetCode",
+          "difficulty": "Easy",
+          "url": "TO_BE_FILLED"
+        },
+        {
+          "title": "Mini Mock (2 Easy + 1 Medium)",
+          "platform": "LeetCode",
+          "difficulty": "Medium",
+          "url": "TO_BE_FILLED"
+        }
+      ],
+      "commonMistakes": [
+        "Jumping to code before understanding the approach",
+        "Ignoring edge cases",
+        "Not analyzing time complexity"
+      ],
+      "reflectionPrompt": "What pattern did you learn today and when would you use it?",
+      "placementInsight": "Focus on recognizing the pattern rather than memorizing the solution.",
+      "revision": [
+        1,
+        3,
+        7,
+        15,
+        30
+      ]
+    }
+  ]
+}

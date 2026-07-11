@@ -1,0 +1,93 @@
+{
+  "id": "blind-75",
+  "title": "Blind 75",
+  "description": "The classic, curated list of the 75 most essential LeetCode interview questions.",
+  "version": "1.0.0",
+  "weeks": [
+    {
+      "id": "week-sequences",
+      "weekNumber": 1,
+      "title": "Sequences",
+      "days": [
+        {
+          "id": "day-blind-01",
+          "dayNumber": 1,
+          "topic": "Two Sum & Buy/Sell Stock",
+          "difficulty": "Easy",
+          "estimatedTime": "2 hours",
+          "objective": "Review the two core problems on arrays and sliding window from Blind 75.",
+          "learningGoals": [
+            "Implement O(N) Two Sum lookup.",
+            "Understand the sliding window representation of profit margins."
+          ],
+          "resources": [
+            {
+              "id": "res-blind-twosum-video",
+              "type": "Video",
+              "title": "Two Sum Explanation",
+              "channel": "NeetCode",
+              "duration": "09:30",
+              "url": "https://www.youtube.com/watch?v=KLlXCFG5TkA"
+            }
+          ],
+          "problems": [
+            {
+              "id": "prob-blind-twosum",
+              "title": "Two Sum",
+              "platform": "LeetCode",
+              "difficulty": "Easy",
+              "url": "https://leetcode.com/problems/two-sum/",
+              "pattern": "Arrays & Hashing",
+              "estimatedSolvingTime": 15,
+              "companies": ["Amazon", "Google", "Meta"]
+            },
+            {
+              "id": "prob-blind-stock",
+              "title": "Best Time to Buy and Sell Stock",
+              "platform": "LeetCode",
+              "difficulty": "Easy",
+              "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+              "pattern": "Sliding Window",
+              "estimatedSolvingTime": 15,
+              "companies": ["Microsoft", "Uber"]
+            }
+          ]
+        },
+        {
+          "id": "day-blind-02",
+          "dayNumber": 2,
+          "topic": "Product of Array Except Self",
+          "difficulty": "Medium",
+          "estimatedTime": "2 hours",
+          "objective": "Solve product sequences without using the division operator.",
+          "learningGoals": [
+            "Learn to build prefix and suffix product arrays.",
+            "Optimize spaces down to O(1) auxiliary complexity."
+          ],
+          "resources": [
+            {
+              "id": "res-blind-product-video",
+              "type": "Video",
+              "title": "Product of Array Except Self - Leetcode 238",
+              "channel": "NeetCode",
+              "duration": "18:40",
+              "url": "https://www.youtube.com/watch?v=b8yGgoe--hY"
+            }
+          ],
+          "problems": [
+            {
+              "id": "prob-blind-product",
+              "title": "Product of Array Except Self",
+              "platform": "LeetCode",
+              "difficulty": "Medium",
+              "url": "https://leetcode.com/problems/product-of-array-except-self/",
+              "pattern": "Arrays & Hashing",
+              "estimatedSolvingTime": 30,
+              "companies": ["Facebook", "Apple"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+**/node_modules/
+target/
+**/target/
+dist/
+**/dist/
+dist-ssr/
+
+# Java/Maven
+*.class
+*.jar
+*.war
+*.ear
+.project
+.classpath
+.factorypath
+.settings/
+.maven/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / IDEs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environments
+.env
+.env.local
+.env.*.local

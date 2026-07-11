@@ -1,0 +1,20 @@
+{
+  "id": "dsa-placement",
+  "version": "1.0.0",
+  "title": "DSA Placement Bootcamp",
+  "language": "Java",
+  "durationDays": 60,
+  "author": "Curated with ChatGPT",
+  "structure": "week-files",
+  "weekFiles": [
+    "week1-arrays.json",
+    "week2-binary-search.json",
+    "week3-strings-hashing.json",
+    "week4-linked-lists.json",
+    "week5-stack-queue-recursion.json",
+    "week6-trees.json",
+    "week7-heaps-graphs.json",
+    "week8-advanced-graphs-dp.json",
+    "week9-placement-sprint.json"
+  ]
+}
